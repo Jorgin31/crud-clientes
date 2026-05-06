@@ -1,0 +1,22 @@
+<!-- 3 - Interface de login do sistema -->
+
+<!-- Criar uma div para desabilitar imagem em MOBILE -->
+<!-- OBS 1: Para interface maiores, display exibe e bloqueia -->
+<!-- OBS 2: Para interfaces menores, display=none -->
+<div class="area-login-background"></div>
+
+<!-- Div para a área de login -->
+<div class="area-form">
+    <form action="">
+        <!-- Título do form -->
+        <h1 class="titulo">CRUD DE CLIENTES</h1>
+        <!-- Subtítulo do form -->
+        <h2 class="subtitulo">Gestão de Clientes</h2>
+        <input [(ngModel)]="userName" [ngModelOptions]="{standalone: true}" class="input-form" type="text" placeholder="Digite seu nome">
+        <div class="btn-area">
+            <app-button txtButton="ACESSAR" (click)="login()"></app-button>
+        </div>
+    </form>
+
+    <footer class="footer">© 2026 - Desenvolvido por JorginDoGrau MG - Todos os direitos reservados</footer>
+</div>

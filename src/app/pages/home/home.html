@@ -1,0 +1,116 @@
+<app-menu></app-menu>
+
+<!-- Criar a linha principal para receber os elementos -->
+<div class="container-fluid pt-4" style="background: rgb(255, 152, 152);">
+    <div class="row">
+
+        <!-- Coluna/card esquerda -->
+        <div class="col-8" style="background-color: rgb(255, 112, 112);">
+
+            <!-- Card Superior - Esquerdo - Marketing -->
+            <div class="cardSuperior">
+                <div class="row">
+                    <div class="col-8">
+                        <h1 class="titulo">CRUD Clientes</h1>
+                        <h3 class="subtitulo">
+                            Mais <span>eficiênte</span> na gestão dos clientes e suas necessidades.
+                            Com CRUD Clientes seu trabalho fica mais <span>rápido</span> e <span>preciso</span>.
+                            Simplifique a gestão de Clientes de sua empresa!
+                            Dashboard com informações gerais do sistema.
+                        </h3>
+                    </div>
+
+                    <div class="col-4">
+                        <img src="../../../assets/dashboard.png" width="100%" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cards do meio
+              -->
+            <div class="row">
+
+                <!-- Card meio - Esquerda -->
+                <div class="col-6">
+                    <div class="card-info">
+                        <div class="row">
+                            <div class="col-8">
+                                <p class="texto-card">Total de clientes cadastrados</p>
+                                <p class="numero-card">80</p>
+                                <p class="destaque-card">+5 clientes adicionados hoje</p>
+                            </div>
+
+                            <div class="col-4">
+                                <!-- Para o spinner funcionar deve-se fazer o import da biblioteca -> app-module.ts -->
+                                <!-- Biblioteca: import { MatProgressSpinnerModule } from '@angular/material/progress-spinner'; -->
+                                <!-- Caso seja necessário instale a biblioteca de materiais do Angular no projeto novamente -->
+                                <mat-progress-spinner class="example-margin mx-auto"
+                                    mode="determinate"
+                                    value="80">
+                                </mat-progress-spinner>
+                                <p class="info-spinner">80/150</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card meio - Direita -->
+                <div class="col-6">
+                    <div class="card-info">
+                        <div class="row">
+                            <div class="col-8">
+                                <p class="texto-card">Total de clientes ativos</p>
+                                <p class="numero-card">68</p>
+                                <p class="destaque-card">+2 clientes este mês</p>
+                            </div>
+
+                            <div class="col-4">
+                                <mat-progress-spinner class="example-margin mx-auto"
+                                    mode="determinate"
+                                    value="50">
+                                </mat-progress-spinner>
+                                <p class="info-spinner">80/150</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card info/user - Direita -->
+        <div class="col-4">
+            <div class="row">
+                <div class="foto">
+                    <mat-icon>account_circle</mat-icon>
+                </div>
+                <div class="nome">
+                    <p>Jorge</p>
+                </div>
+                <div class="re">31102008</div>
+                <div class="cargo">JogadorEesports</div>
+            </div>
+
+            <hr class="hr">
+
+            <li>
+                <mat-icon>location_on</mat-icon>
+                Sete Lagoas - MG
+            </li>
+
+            <hr class="hr">
+
+            <li>
+                <mat-icon>person</mat-icon>
+                Perfil do usuário
+            </li>
+
+            <hr class="hr">
+
+            <p class="texto">
+                Se você errar o reset, não se esqueça: dá para errar um double tap também.
+            </p>
+        </div>
+
+    </div>
+</div>

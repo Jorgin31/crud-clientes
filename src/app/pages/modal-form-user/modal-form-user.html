@@ -1,0 +1,161 @@
+<div class="conteiner">
+    <h1 class="titulo">Cadastro de Clientes</h1>
+    <h1 class="subtitulo">Preencha o formulário com os dados do cliente</h1>
+
+    <!-- Área para formulário com inputs -->
+    <form class="row" [formGroup]="formUser">
+        <div class="col-12">
+            <!-- Inserir os inputs @angular -->
+            <!-- Angular Material -->
+
+            <!-- Nome -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Nome</mat-label>
+                
+                <input 
+                    type="text"
+                    matInput
+                    formControlName="name"
+                    placeholder="Ex: Jorge Fernando..."
+                >
+
+                @if (formUser.controls['name'].invalid) {
+                    <mat-error>Digite um nome válido!</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- CPF -->
+            <mat-form-field class="example-full-width">
+                <mat-label>CPF</mat-label>
+
+                <input
+                type="text"
+                matInput
+                formControlName="cpf"
+                placeholder="Ex: 000.000.000-00">
+
+                @if (formUser.controls['cpf'].invalid) {
+                    <mat-error>CPF inválido!</mat-error>
+                }
+            </mat-form-field>
+            
+            <!-- Fone -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Fone</mat-label>
+
+                <input
+                type="text"
+                matInput
+                formControlName="fone"
+                placeholder="Ex: (31)98765-4321">
+
+                @if (formUser.controls['fone'].invalid) {
+                    <mat-error>Digite um número válido!</mat-error>
+                }
+            </mat-form-field>
+            
+            <!-- E-mail -->
+            <mat-form-field class="example-full-width">
+                <mat-label>E-mail</mat-label>
+
+                <input 
+                type="email"
+                matInput
+                formUser="email"
+                placeholder="Ex: emailExemple@gmail.com">
+
+                @if (formUser.controls['email'].invalid) {
+                    <mat-error>Digite um email válido!</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- CEP -->
+            <mat-form-field class="example-full-width">
+                <mat-label>CEP</mat-label>
+
+                <input 
+                type="text" 
+                matInput 
+                formUser="cep" 
+                placeholder="Ex: 00000-00">
+
+                @if (formUser.controls['cep'].invalid) {
+                    <mat-error>CEP inválido!</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Rua -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Rua</mat-label>
+
+                <input 
+                type="text" 
+                matInput 
+                formUser="rua" 
+                placeholder="Ex: Rua VimD4">
+
+                @if (formUser.controls['rua'].invalid) {
+                <mat-error>Digite uma rua válida!</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Num -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Num</mat-label>
+                
+                <input 
+                type="text" 
+                matInput 
+                formUser="num" 
+                placeholder="Ex: 777">
+
+                @if (formUser.controls['num'].invalid) {
+                    <mat-error>Digite um numero de moradia válido!</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Compl -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Compl</mat-label>
+
+                <input 
+                type="text" 
+                matInput 
+                formUser="compl" 
+                placeholder="Ex: Bl-4/Apto-701">
+
+                @if (formUser.controls['compl'].invalid) {
+                    <mat-error>Algo deu errado!</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Bairro -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Bairro</mat-label>
+
+                <input type="text" 
+                matInput 
+                formUser="bairro" 
+                placeholder="Ex: Bairro FuiD4">
+
+                @if (formUser.controls['bairro'].invalid) {
+                    <mat-error>Digite um bairro existente!</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Cidade -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Cidade</mat-label>
+
+                <input type="text" 
+                matInput 
+                formUser="cidade" 
+                placeholder="Ex: Sete Lagoas">
+
+                @if (formUser.controls['cidade'].invalid) {
+                    <mat-error>Digite uma cidade existente!</mat-error>
+                }
+            </mat-form-field>
+        </div>
+    </form>
+</div>
